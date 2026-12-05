@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">705203057687-iquvh7cmr4gs3hh2mm8o060pd9ojfp9s.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">705203057687</string>
+    <string name="google_api_key" translatable="false">AIzaSyCEYjRNbPY1SCZLID2WMsvsKAAhGyEaUKU</string>
+    <string name="google_app_id" translatable="false">1:705203057687:android:be80c1c48864b597955852</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCEYjRNbPY1SCZLID2WMsvsKAAhGyEaUKU</string>
+    <string name="google_storage_bucket" translatable="false">syncteam-v1.firebasestorage.app</string>
+    <string name="project_id" translatable="false">syncteam-v1</string>
+</resources>

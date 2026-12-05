@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_cek_bukti.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_cek_bukti.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/bottom_sheet_tukar_tugas.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/bottom_sheet_tukar_tugas.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_buat_kelompok.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_buat_kelompok.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_register.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_notifikasi.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_notifikasi.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/dialog_edit_draf_ai.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/dialog_edit_draf_ai.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/fragment_workspace.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/fragment_workspace.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/bottom_sheet_upgrade_pro.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/bottom_sheet_upgrade_pro.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_kirim_bukti.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_kirim_bukti.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_swap_task.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_swap_task.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/fragment_profil.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/fragment_profil.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_member_point_pill.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_member_point_pill.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/fragment_beranda.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/fragment_beranda.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_workspace_group.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_workspace_group.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/bottom_sheet_pengaturan_kelompok.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/bottom_sheet_pengaturan_kelompok.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_tambah_tugas.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_tambah_tugas.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_login.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_main.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/fragment_aktivitas.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/fragment_aktivitas.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_arsip_proyek.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_arsip_proyek.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/dialog_edit_profil.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/dialog_edit_profil.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_activity.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_activity.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_task_board.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_task_board.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_pengaturan_notifikasi.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_pengaturan_notifikasi.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/dialog_ubah_sandi.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/dialog_ubah_sandi.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_task_board.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_task_board.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/bottom_sheet_aksi_cepat.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/bottom_sheet_aksi_cepat.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/view_badge_pro.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/view_badge_pro.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/activity_splash.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_task_draft.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_task_draft.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_calendar_day.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/bottom_sheet_checkout_qris.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/bottom_sheet_checkout_qris.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/dialog_alasan_revisi.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/dialog_alasan_revisi.xml"
+    },
+    {
+        "merged": "com.edutech.syncteam.app-mergeReleaseResources-61:/layout/item_queue_task.xml",
+        "source": "com.edutech.syncteam.app-main-63:/layout/item_queue_task.xml"
+    }
+]

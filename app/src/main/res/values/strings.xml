@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SyncTeam</string>
+    <string name="app_tagline">Kerja kelompok lebih adil, terstruktur, dan transparan</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_aktivitas">Aktivitas</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Task Weight Categories -->
+    <string name="weight_light">Ringan · 10p</string>
+    <string name="weight_medium">Sedang · 25p</string>
+    <string name="weight_heavy">Berat · 50p</string>
+
+    <!-- Task Status Labels -->
+    <string name="status_available">Tersedia</string>
+    <string name="status_in_progress">Dikerjakan</string>
+    <string name="status_needs_review">Butuh Review</string>
+    <string name="status_needs_revision">Perlu Revisi</string>
+    <string name="status_completed">Selesai</string>
+    <string name="status_locked">Terkunci</string>
+    <string name="status_takeover">Ambil Alih</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_approve">Setujui (ACC)</string>
+    <string name="action_revise">Revisi</string>
+    <string name="action_claim">Ambil Tugas</string>
+    <string name="action_swap">Tukar Tugas</string>
+    <string name="action_takeover">Ambil Alih</string>
+    <string name="action_submit_proof">Kirim Bukti</string>
+    <string name="action_check_proof">Cek Bukti</string>
+
+    <!-- SyncTeam Pro Subscription -->
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_free">Paket Gratis</string>
+    <string name="badge_pro_trial">Uji Coba Pro (7 Hari)</string>
+    <string name="badge_pro_active">SyncTeam Pro</string>
+    <string name="pro_subtitle">Buka akses kolaborasi tim dan AI tanpa batas untuk seluruh proyek kuliahmu.</string>
+    <string name="package_title">Paket Berlangganan</string>
+    <string name="plan_free">Gratis</string>
+    <string name="plan_trial">Uji Coba 7 Hari</string>
+    <string name="plan_pro">Berlangganan</string>
+    <string name="upgrade_pro">Tingkatkan ke SyncTeam Pro</string>
+    <string name="lihat_detail_pro">Lihat Detail Paket</string>
+    <string name="lanjut_pembayaran">Lanjut Pembayaran</string>
+    <string name="konfirmasi_pembayaran">Konfirmasi Pembayaran</string>
+    <string name="trik_7_hari">Uji Coba Gratis 7 Hari</string>
+    <string name="mulai_gunakan_pro">Mulai Gunakan Fitur Pro</string>
+    <string name="kembali_paket_gratis">Kembalikan ke Paket Gratis (Reset Demo)</string>
+    <string name="pro_aktif_title">SyncTeam Pro Aktif!</string>
+    <string name="trial_aktif_title">Uji Coba 7 Hari Aktif!</string>
+    <string name="pro_aktif_message">Selamat! Paket SyncTeam Pro kamu sudah aktif hingga %s.</string>
+    <string name="trial_aktif_message">Selamat! Uji coba 7 hari kamu sudah aktif hingga %s.</string>
+    <string name="pro_benefits_title">Keunggulan SyncTeam Pro</string>
+    <string name="benefit_unlimited_group">Buat kelompok aktif tanpa batas</string>
+    <string name="benefit_unlimited_ai">Pecah tugas otomatis dengan AI tanpa batas</string>
+    <string name="benefit_member_capacity">Kapasitas hingga 20 anggota per kelompok</string>
+    <string name="benefit_pro_badge">Lencana Pro eksklusif pada profil</string>
+    <string name="benefit_free_quota">Maks. 2 kelompok aktif &amp; 3x pecah tugas AI per proyek.</string>
+    <string name="quota_groups_full">Kuota 2 kelompok gratis sudah penuh</string>
+    <string name="quota_ai_exhausted">Kuota 3x AI gratis pada proyek ini sudah habis</string>
+    <string name="ai_unlimited_pro">Akses AI Tanpa Batas (Pro)</string>
+    <string name="ai_quota_remaining">Sisa kuota AI gratis: %d/3 untuk proyek ini</string>
+    <string name="pro_until">Aktif hingga %s</string>
+    <string name="package_bulanan">Bulanan</string>
+    <string name="package_semester">1 Semester</string>
+    <string name="package_price_bulanan">Rp15.000</string>
+    <string name="package_price_semester">Rp49.000</string>
+    <string name="package_per_month">per bulan</string>
+    <string name="package_per_4_month">per 4 bulan</string>
+    <string name="badge_pro_savings">Hemat 18%</string>
+    <string name="package_simulated">Mode Simulasi Pembayaran — Integrasi payment gateway dalam tahap pengembangan</string>
+    <string name="checkout_package_title">Ringkasan Paket</string>
+    <string name="checkout_success_title">Pembayaran Berhasil</string>
+    <string name="pembayaran_belum_tersedia_judul">Pembayaran Belum Tersedia</string>
+    <string name="pembayaran_belum_tersedia_pesan">Fitur pembayaran otomatis masih dalam tahap pengembangan. Silakan gunakan Uji Coba Gratis 7 Hari untuk mencoba seluruh fitur SyncTeam Pro.</string>
+    <string name="pembayaran_mengerti">Mengerti</string>
+</resources>

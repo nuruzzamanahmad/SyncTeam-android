@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lencana lingkaran kecil (gaya verified badge) di sudut foto profil. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/indigo_muted"
+        android:startColor="@color/indigo_primary"
+        android:type="linear" />
+    <stroke
+        android:width="2dp"
+        android:color="@color/surface_card" />
+</shape>

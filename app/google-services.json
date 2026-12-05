@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "705203057687",
+    "project_id": "syncteam-v1",
+    "storage_bucket": "syncteam-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705203057687:android:be80c1c48864b597955852",
+        "android_client_info": {
+          "package_name": "com.edutech.syncteam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "705203057687-27hesae6qjqpas17mdhlc7qt2v3utlln.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.edutech.syncteam",
+            "certificate_hash": "96e416074b83ce2c4248429f66ea2e1bcddbb795"
+          }
+        },
+        {
+          "client_id": "705203057687-ihlhqm33s2hnt7489fd3jnml7pp8moah.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.edutech.syncteam",
+            "certificate_hash": "6c334189301f400fe557a40b741da4c685870d1e"
+          }
+        },
+        {
+          "client_id": "705203057687-iquvh7cmr4gs3hh2mm8o060pd9ojfp9s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEYjRNbPY1SCZLID2WMsvsKAAhGyEaUKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "705203057687-iquvh7cmr4gs3hh2mm8o060pd9ojfp9s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

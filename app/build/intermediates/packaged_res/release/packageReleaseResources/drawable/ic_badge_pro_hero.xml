@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lencana lingkaran eksklusif SyncTeam Pro: cincin tipis, inti gradasi indigo, bintang putih, dan kilau. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Lingkaran luar tipis -->
+    <path
+        android:pathData="M32,32m-30.5,0a30.5,30.5 0 1,1 61,0a30.5,30.5 0 1,1 -61,0"
+        android:strokeColor="#C7D2FE"
+        android:strokeWidth="1.5" />
+
+    <!-- Lingkaran inti gradasi ungu-indigo -->
+    <path android:pathData="M32,32m-26,0a26,26 0 1,1 52,0a26,26 0 1,1 -52,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#6366F1"
+                android:endX="54"
+                android:endY="54"
+                android:startColor="#4F46E5"
+                android:startX="10"
+                android:startY="10"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Bintang 5 sudut putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32.00,21.00 L35.17,29.13 L43.89,29.64 L37.14,35.17 L39.35,43.61 L32.00,38.90 L24.65,43.61 L26.86,35.17 L20.11,29.64 L28.83,29.13 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.2" />
+
+    <!-- Kilau kanan atas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46.5,13.5 Q47.71,17.79 52.0,19 Q47.71,20.21 46.5,24.5 Q45.29,20.21 41.0,19 Q45.29,17.79 46.5,13.5 Z" />
+
+    <!-- Kilau kiri bawah -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M17.5,42.0 Q18.49,45.51 22.0,46.5 Q18.49,47.49 17.5,51.0 Q16.51,47.49 13.0,46.5 Q16.51,45.51 17.5,42.0 Z" />
+</vector>
